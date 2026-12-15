@@ -3,9 +3,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>XAOL Software Studio | Ingeniería Web y Sistemas a Medida para PyMEs</title>
-  <meta name="description" content="Estudio de software independiente fundado por ingenieros de la UNAM (FES Cuautitlán). Páginas de captación, sistemas de gestión SQL y facturación SAT CFDI 4.0 sin rentas mensuales.">
-  
+  <title>XAOL Software Studio | Ingeniería Web, Sistemas SQL y SAT CFDI 4.0 en México</title>
+  <meta name="description" content="Estudio independiente de ingeniería de software en México fundado por Ian Miguel Delgado Huitrón. Páginas de captación, sistemas SQL, automatización y herramientas fiscales SAT CFDI 4.0 con código propio y cero rentas mensuales.">
+  <link rel="canonical" href="https://xaol-website.vercel.app/">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+  <!-- OpenGraph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:site_name" content="XAOL Software Studio">
+  <meta property="og:title" content="XAOL Software Studio | Ingeniería Web, Sistemas SQL y SAT CFDI 4.0 en México">
+  <meta property="og:description" content="Estudio independiente de ingeniería de software en México fundado por Ian Miguel Delgado Huitrón. Páginas de captación, sistemas SQL, automatización y herramientas fiscales SAT CFDI 4.0 con código propio y cero rentas mensuales.">
+  <meta property="og:url" content="https://xaol-website.vercel.app/">
+  <meta property="og:image" content="https://xaol-website.vercel.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="XAOL Software Studio — Ingeniería de Software en México">
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="XAOL Software Studio | Ingeniería Web, Sistemas SQL y SAT CFDI 4.0 en México">
+  <meta name="twitter:description" content="Estudio independiente de ingeniería de software en México. Páginas de captación, sistemas SQL, automatización y herramientas fiscales SAT CFDI 4.0 con código propio y cero rentas mensuales.">
+  <meta name="twitter:image" content="https://xaol-website.vercel.app/og-image.png">
+
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -15,11 +35,15 @@
         extend: {
           colors: {
             brand: {
-              emerald: '#10b981',
-              dark: '#09090b',
-              panel: '#121215',
-              surface: '#18181b',
-              border: '#27272a'
+              obsidian: '#0D0C0B',
+              panel: '#161513',
+              surface: '#1D1B18',
+              border: '#2A2825',
+              ivory: '#F5F3EF',
+              brass: '#C6A463',
+              brassLight: '#D9BC7E',
+              emerald: '#10B981',
+              wine: '#611624'
             }
           },
           fontFamily: {
@@ -38,27 +62,30 @@
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <style>
+    :root {
+      color-scheme: dark;
+    }
     body {
       font-family: 'Plus Jakarta Sans', sans-serif;
-      background-color: #09090b;
-      color: #e4e4e7;
+      background-color: #0D0C0B;
+      color: #F5F3EF;
     }
     .font-mono { font-family: 'JetBrains Mono', monospace; }
-    
+
     .tech-border {
-      border: 1px solid #27272a;
+      border: 1px solid #2A2825;
     }
     .card-solid {
-      background: #121215;
-      border: 1px solid #27272a;
+      background: #161513;
+      border: 1px solid #2A2825;
     }
     .card-solid:hover {
-      border-color: #3f3f46;
+      border-color: rgba(198, 164, 99, 0.45);
     }
     .badge-eng {
-      background: #18181b;
-      border: 1px solid #27272a;
-      color: #a1a1aa;
+      background: #1D1B18;
+      border: 1px solid #2A2825;
+      color: #A8A29E;
     }
   </style>
 
@@ -68,17 +95,28 @@
     "@graph": [
       {
         "@type": "ProfessionalService",
-        "name": "XAOL Studio",
-        "description": "Estudio de software independiente fundado por ingenieros de la UNAM (FES Cuautitlán). Páginas de captación y sistemas de gestión a medida para PyMEs del Estado de México y CDMX.",
+        "name": "XAOL Software Studio",
+        "alternateName": "XAOL",
+        "description": "Estudio independiente de ingeniería de software en México fundado por Ian Miguel Delgado Huitrón. Páginas de captación, sistemas SQL, automatización y herramientas fiscales SAT CFDI 4.0 con código propio y cero rentas mensuales.",
         "url": "https://xaol-website.vercel.app",
-        "logo": "https://xaol-website.vercel.app/favicon.ico",
+        "image": "https://xaol-website.vercel.app/og-image.png",
+        "logo": "https://xaol-website.vercel.app/favicon.svg",
         "telephone": "+525931269253",
         "email": "xaolstudio@gmail.com",
+        "founder": {
+          "@type": "Person",
+          "name": "Ian Miguel Delgado Huitrón"
+        },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Ciudad de México y Estado de México",
           "addressCountry": "MX"
         },
+        "sameAs": [
+          "https://github.com/Xaol-Studio",
+          "https://www.instagram.com/xaol.mx/",
+          "https://www.tiktok.com/@xaol.mx"
+        ],
         "priceRange": "$$"
       },
       {
@@ -86,26 +124,26 @@
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "¿Por qué preferir a dos ingenieros independientes frente a una agencia tradicional?",
+            "name": "¿Por qué trabajar con un estudio independiente de ingeniería frente a una agencia tradicional?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Plataformas o agencias tradicionales te atan a pagar mensualidades de por vida. Con nosotros pagas el desarrollo y el software es tuyo para siempre, sin intermediarios."
+              "text": "Las plataformas de renta o agencias tradicionales te atan a pagar mensualidades indefinidas y pasan tus requerimientos por ejecutivos comerciales. En XAOL Software Studio tratas directo con quien diseña y programa tu sistema, pagas el desarrollo con alcance cerrado y el código fuente es 100% tuyo."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Cuánto cuesta una página web o sistema?",
+            "name": "¿Cuánto cuesta una página web o un sistema a medida?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Páginas de captación desde $1,950 MXN y sistemas PyME / SQL desde $4,800 MXN."
+              "text": "Contamos con paquetes productizados de arranque con alcance cerrado desde $1,950 MXN para web de captación y desde $4,800 MXN para sistemas PyME SQL. Para sistemas a medida, automatización con IA o integraciones SAT/CFDI realizamos un diagnóstico técnico y cotización específica."
             }
           },
           {
             "@type": "Question",
-            "name": "¿Cuál es el tiempo de entrega?",
+            "name": "¿Cuál es el tiempo de entrega y cómo se trabaja?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "El tiempo de entrega promedio es de 3 a 10 días hábiles."
+              "text": "Los paquetes productizados de arranque se entregan en promedio de 3 a 12 días hábiles según el alcance seleccionado. Se trabaja con 50% de anticipo al cerrar requerimientos y 50% al entregar el software probado y en funcionamiento, con 1 ronda de ajustes incluida."
             }
           }
         ]
@@ -114,136 +152,136 @@
   }
   </script>
 </head>
-<body class="selection:bg-zinc-800 selection:text-white min-h-screen flex flex-col antialiased">
+<body class="bg-[#0D0C0B] text-[#F5F3EF] selection:bg-[#C6A463]/25 selection:text-[#F5F3EF] min-h-screen flex flex-col antialiased">
 
   <!-- TOP STATUS BAR -->
-  <div class="bg-zinc-950 border-b border-zinc-800/80 py-2 px-4 text-[11px] font-mono text-zinc-400">
+  <div class="bg-[#0D0C0B] border-b border-[#2A2825] py-2 px-4 text-[11px] font-mono text-zinc-400">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
       <div class="flex items-center gap-2">
         <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-        <span class="text-zinc-200 font-semibold tracking-wide">XAOL STUDIO</span>
+        <span class="text-[#C6A463] font-semibold tracking-wide">XAOL SOFTWARE STUDIO</span>
         <span class="text-zinc-700">|</span>
-        <span class="text-zinc-400 hidden sm:inline">Ingeniería de Software · UNAM FES Cuautitlán</span>
-        <span class="text-zinc-400 sm:hidden">UNAM FES Cuautitlán</span>
+        <span class="text-zinc-400 hidden sm:inline">Estudio Independiente de Ingeniería · México</span>
+        <span class="text-zinc-400 sm:hidden">Ingeniería · MX</span>
       </div>
       <div class="flex items-center gap-4 text-[10px]">
-        <span class="text-zinc-400">📍 CDMX / Estado de México</span>
+        <span class="text-zinc-400">CDMX / Estado de México</span>
         <span class="text-emerald-400 font-medium bg-emerald-950/40 px-2 py-0.5 rounded border border-emerald-800/60">
-          Proyectos Q4 2026 Disponibles
+          Agenda Dic 2026 · Q1 2027 Abierta
         </span>
       </div>
     </div>
   </div>
 
   <!-- NAVBAR -->
-  <header class="sticky top-0 z-50 bg-[#09090b]/95 backdrop-blur-md border-b border-zinc-800">
+  <header class="sticky top-0 z-50 bg-[#0D0C0B]/95 backdrop-blur-md border-b border-[#2A2825]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      
+
       <!-- Brand Logo -->
       <a href="#" class="flex items-center gap-3 group">
-        <div class="w-8 h-8 rounded bg-zinc-900 border border-zinc-700 flex items-center justify-center font-mono font-bold text-zinc-100 text-xs transition group-hover:border-zinc-500">
+        <div class="w-8 h-8 rounded bg-[#161513] border border-[#C6A463]/60 flex items-center justify-center font-mono font-bold text-[#C6A463] text-xs transition group-hover:border-[#C6A463]">
           X_
         </div>
         <div class="flex flex-col">
-          <span class="font-bold tracking-tight text-white text-base leading-none">XAOL</span>
-          <span class="text-[9px] font-mono tracking-widest text-zinc-500 uppercase mt-0.5">Software Studio</span>
+          <span class="font-bold tracking-tight text-[#F5F3EF] text-base leading-none">XAOL</span>
+          <span class="text-[9px] font-mono tracking-widest text-[#C6A463] uppercase mt-0.5">Software Studio</span>
         </div>
       </a>
 
       <!-- Navigation Links -->
       <nav class="hidden md:flex items-center gap-8 text-xs font-medium text-zinc-300">
-        <a href="#diferencia" class="hover:text-white transition">Ventaja Técnica</a>
-        <a href="#portafolio" class="hover:text-white transition">Demos Reales</a>
-        <a href="#cotizador" class="hover:text-white transition">Presupuesto en Pesos</a>
-        <a href="#equipo" class="hover:text-white transition">Equipo</a>
-        <a href="#faq" class="hover:text-white transition">Preguntas Frecuentes</a>
+        <a href="#diferencia" class="hover:text-[#C6A463] transition">Ventaja Técnica</a>
+        <a href="#portafolio" class="hover:text-[#C6A463] transition">Demos Reales</a>
+        <a href="#cotizador" class="hover:text-[#C6A463] transition">Presupuesto en Pesos</a>
+        <a href="#equipo" class="hover:text-[#C6A463] transition">Estudio</a>
+        <a href="#faq" class="hover:text-[#C6A463] transition">Preguntas Frecuentes</a>
       </nav>
 
       <!-- Action Button -->
       <div class="flex items-center gap-3">
-        <a href="https://wa.me/525931269253?text=Hola%20Xaol,%20me%20interesa%20un%20proyecto%20de%20software" target="_blank" class="px-4 py-2 rounded bg-zinc-100 hover:bg-white text-zinc-950 text-xs font-bold transition flex items-center gap-1.5 shadow-sm">
+        <a href="https://wa.me/525931269253?text=Hola%20XAOL,%20me%20interesa%20un%20proyecto%20de%20software" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded bg-emerald-500 hover:bg-emerald-400 text-[#0D0C0B] text-xs font-bold transition flex items-center gap-1.5 shadow-sm">
           <span>Hablar por WhatsApp</span>
-          <span class="font-mono text-zinc-500">↗</span>
+          <span class="font-mono">↗</span>
         </a>
       </div>
     </div>
   </header>
 
   <!-- HERO SECTION -->
-  <section class="relative pt-16 pb-20 border-b border-zinc-800 bg-[#09090b]">
+  <section class="relative pt-16 pb-20 border-b border-[#2A2825] bg-[#0D0C0B]">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="max-w-3xl">
-        
+
         <!-- Tagline Badge -->
-        <div class="inline-flex items-center gap-2 px-3 py-1 rounded border border-zinc-800 bg-zinc-900/60 text-zinc-300 text-xs font-mono mb-6">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded border border-[#2A2825] bg-[#161513] text-zinc-300 text-xs font-mono mb-6">
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
-          Cero plantillas infladas. Código directo de los ingenieros.
+          <span>Cero plantillas infladas. Código propio, sin rentas mensuales.</span>
         </div>
 
         <!-- Main Headline -->
-        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.08]">
+        <h1 class="text-3xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-[#F5F3EF] leading-[1.08]">
           Software a medida y plataformas web para negocios en México.
         </h1>
 
         <!-- Subheadline -->
         <p class="mt-6 text-base sm:text-lg text-zinc-400 leading-relaxed max-w-2xl">
-          Desarrollado directamente por estudiantes de <strong>Informática de la UNAM (FES Cuautitlán)</strong>. Ayudamos a clínicas, refaccionarias, distribuidoras y comercios a dejar de perder clientes en hojas de Excel desordenadas y páginas que tardan 8 segundos en cargar.
+          Estudio independiente de ingeniería de software en México. Construimos sitios web de captación, menús QR, cotizadores, sistemas SQL e integraciones fiscales SAT para comercios y PyMEs que quieren operar sin rentas mensuales ni comisiones.
         </p>
 
         <!-- CTAs -->
         <div class="mt-8 flex flex-col sm:flex-row items-center gap-3 font-medium">
-          <a href="#cotizador" class="w-full sm:w-auto px-6 py-3.5 rounded bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2">
+          <a href="#cotizador" class="w-full sm:w-auto px-6 py-3.5 rounded bg-[#C6A463] hover:bg-[#D9BC7E] text-[#0D0C0B] font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2">
             <span>Calcular Presupuesto (Desde $1,950 MXN)</span>
             <span class="font-mono">↓</span>
           </a>
-          <a href="#portafolio" class="w-full sm:w-auto px-6 py-3.5 rounded bg-zinc-900 hover:bg-zinc-800 text-zinc-200 border border-zinc-700 text-xs font-semibold transition flex items-center justify-center gap-2">
-            <span>Probar Demos en Vivo</span>
-            <span class="font-mono">↗</span>
+          <a href="#portafolio" class="w-full sm:w-auto px-6 py-3.5 rounded bg-[#161513] hover:bg-[#1D1B18] text-[#F5F3EF] border border-[#2A2825] text-xs font-semibold transition flex items-center justify-center gap-2">
+            <span>Probar 6 Demos en Vivo</span>
+            <span class="font-mono text-[#C6A463]">↗</span>
           </a>
         </div>
 
         <!-- Engineering Trust Specs -->
         <div class="mt-8 flex flex-wrap items-center gap-3 text-xs font-mono text-zinc-400">
-          <span class="px-2.5 py-1 rounded border border-zinc-800 bg-zinc-900/40">✓ SAT CFDI 4.0 Compliant</span>
-          <span class="px-2.5 py-1 rounded border border-zinc-800 bg-zinc-900/40">✓ Bases de Datos SQL Relacionales</span>
-          <span class="px-2.5 py-1 rounded border border-zinc-800 bg-zinc-900/40">✓ Código 100% Tuyo (Sin Rentas)</span>
+          <span class="px-2.5 py-1 rounded border border-[#2A2825] bg-[#161513]"><span class="text-emerald-400">✓</span> SAT CFDI 4.0 Compliant</span>
+          <span class="px-2.5 py-1 rounded border border-[#2A2825] bg-[#161513]"><span class="text-emerald-400">✓</span> Bases de Datos SQL Relacionales</span>
+          <span class="px-2.5 py-1 rounded border border-[#2A2825] bg-[#161513]"><span class="text-emerald-400">✓</span> Código 100% Tuyo (Sin Rentas)</span>
         </div>
 
       </div>
 
-      <!-- SYSTEM ARCHITECTURE BLUEPRINT (Muestra solidez técnica real) -->
+      <!-- SYSTEM ARCHITECTURE BLUEPRINT -->
       <div class="mt-14 card-solid rounded-lg overflow-hidden font-mono text-xs">
-        
-        <div class="bg-zinc-900/90 px-4 py-3 border-b border-zinc-800 flex items-center justify-between text-zinc-400">
+
+        <div class="bg-[#1D1B18] px-4 py-3 border-b border-[#2A2825] flex items-center justify-between text-zinc-400">
           <div class="flex items-center gap-2">
             <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
-            <span class="text-zinc-200 font-semibold">ESPECIFICACIÓN DE ARQUITECTURA XAOL</span>
+            <span class="text-[#C6A463] font-semibold">ESPECIFICACIÓN DE ARQUITECTURA XAOL</span>
           </div>
-          <span class="text-[11px] text-zinc-500 hidden sm:inline">Stack Estándar de Producción</span>
+          <span class="text-[11px] text-zinc-400 hidden sm:inline">Stack Estándar de Producción</span>
         </div>
 
-        <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6 bg-[#0c0c0e]">
-          
+        <div class="p-6 grid grid-cols-1 md:grid-cols-3 gap-6 bg-[#0D0C0B]">
+
           <div class="space-y-2">
-            <div class="text-zinc-500 text-[10px] uppercase tracking-wider">01 / FRONTEND & VELOCIDAD</div>
-            <div class="text-zinc-100 font-semibold text-sm">Next.js / HTML5 Móvil-First</div>
+            <div class="text-[#C6A463] text-[10px] uppercase tracking-wider">01 / FRONTEND & CONVERSIÓN</div>
+            <div class="text-[#F5F3EF] font-semibold text-sm">Next.js / HTML5 Móvil-First</div>
             <p class="text-zinc-400 text-[11px] font-sans leading-relaxed">
-              Carga en menos de 0.6s en conexiones 4G. Formularios dinámicos con integración directa al WhatsApp del encargado de ventas.
+              Diseño ligero móvil-first enfocado en conversión. Formularios dinámicos con integración directa al WhatsApp de ventas.
             </p>
           </div>
 
           <div class="space-y-2">
-            <div class="text-zinc-500 text-[10px] uppercase tracking-wider">02 / DATOS & GESTIÓN</div>
-            <div class="text-zinc-100 font-semibold text-sm">PostgreSQL / SQLite / Python</div>
+            <div class="text-[#C6A463] text-[10px] uppercase tracking-wider">02 / DATOS & GESTIÓN</div>
+            <div class="text-[#F5F3EF] font-semibold text-sm">PostgreSQL / SQLite / Python</div>
             <p class="text-zinc-400 text-[11px] font-sans leading-relaxed">
-              Catálogos relacionales de miles de artículos, búsquedas indexadas $O(1)$ y control estricto de inventario sin riesgo de corrupción de archivos.
+              Catálogos relacionales de miles de artículos, búsquedas indexadas O(1) y control estricto de inventario sin riesgo de corrupción de archivos.
             </p>
           </div>
 
           <div class="space-y-2">
-            <div class="text-zinc-500 text-[10px] uppercase tracking-wider">03 / PROPIEDAD & CONTROL</div>
-            <div class="text-zinc-100 font-semibold text-sm">Repositorio Git Privado</div>
+            <div class="text-[#C6A463] text-[10px] uppercase tracking-wider">03 / PROPIEDAD & CONTROL</div>
+            <div class="text-[#F5F3EF] font-semibold text-sm">Repositorio Git Privado</div>
             <p class="text-zinc-400 text-[11px] font-sans leading-relaxed">
               Al finalizar se entrega el código fuente completo. Sin plataformas cautivas que te cobren mensualidad por mantener tu propia web activa.
             </p>
@@ -257,37 +295,37 @@
   </section>
 
   <!-- SECCIÓN: POR QUÉ XAOL -->
-  <section id="diferencia" class="py-20 bg-[#0c0c0e] border-b border-zinc-800">
+  <section id="diferencia" class="py-20 bg-[#161513]/50 border-b border-[#2A2825]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="max-w-2xl mb-12">
-        <span class="text-xs font-mono text-zinc-500 uppercase tracking-widest block mb-2">Comparativa de Mercado</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Por qué preferir a ingenieros independientes frente a agencias tradicionales</h2>
+        <span class="text-xs font-mono text-[#C6A463] uppercase tracking-widest block mb-2">Comparativa de Mercado</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#F5F3EF] tracking-tight">Por qué elegir un estudio independiente de ingeniería frente a agencias tradicionales</h2>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        
+
         <div class="card-solid p-6 rounded-lg">
-          <div class="text-zinc-500 font-mono text-xs uppercase mb-3">Ventaja 01</div>
-          <h3 class="text-base font-bold text-zinc-100 mb-2">Sin rentas mensuales forzosas</h3>
+          <div class="text-[#C6A463] font-mono text-xs uppercase mb-3">Ventaja 01</div>
+          <h3 class="text-base font-bold text-[#F5F3EF] mb-2">Sin rentas mensuales forzosas</h3>
           <p class="text-zinc-400 text-xs font-sans leading-relaxed">
-            Plataformas como Wix, Shopify o agencias te cobran de $500 a $1,500 MXN mensuales por existir. Con XAOL pagas el desarrollo y el software es tuyo para siempre.
+            Plataformas como Wix, Shopify o agencias tradicionales te atan a mensualidades indefinidas. Con XAOL pagas el desarrollo y el código fuente es tuyo para siempre.
           </p>
         </div>
 
         <div class="card-solid p-6 rounded-lg">
-          <div class="text-zinc-500 font-mono text-xs uppercase mb-3">Ventaja 02</div>
-          <h3 class="text-base font-bold text-zinc-100 mb-2">Hablas directo con quien programa</h3>
+          <div class="text-[#C6A463] font-mono text-xs uppercase mb-3">Ventaja 02</div>
+          <h3 class="text-base font-bold text-[#F5F3EF] mb-2">Trato directo con dirección técnica</h3>
           <p class="text-zinc-400 text-xs font-sans leading-relaxed">
-            Sin ejecutivos de cuenta ni intermediarios comerciales. Tienes el canal directo de comunicación con los ingenieros que construyen el software para resolver cualquier duda.
+            Sin ejecutivos de cuenta ni teléfono descompuesto. Hablas directamente con quien diseña la arquitectura y programa la solución para tu negocio.
           </p>
         </div>
 
         <div class="card-solid p-6 rounded-lg">
-          <div class="text-zinc-500 font-mono text-xs uppercase mb-3">Ventaja 03</div>
-          <h3 class="text-base font-bold text-zinc-100 mb-2">Bases de datos relacionales reales</h3>
+          <div class="text-[#C6A463] font-mono text-xs uppercase mb-3">Ventaja 03</div>
+          <h3 class="text-base font-bold text-[#F5F3EF] mb-2">Bases de datos relacionales reales</h3>
           <p class="text-zinc-400 text-xs font-sans leading-relaxed">
-            Arquitectura SQL probada. Si manejas 10,000 refacciones o clientes, las consultas responden en milisegundos sin congelarse como una hoja de cálculo compartida.
+            Arquitectura SQL probada. Si manejas miles de refacciones, productos o clientes, las consultas responden en milisegundos sin congelarse como una hoja de cálculo compartida.
           </p>
         </div>
 
@@ -297,36 +335,36 @@
   </section>
 
   <!-- CALCULADORA DE ROI -->
-  <section id="roi-calculator" class="py-20 bg-[#09090b] border-b border-zinc-800">
+  <section id="roi-calculator" class="py-20 bg-[#0D0C0B] border-b border-[#2A2825]">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="text-center max-w-xl mx-auto mb-10">
-        <span class="text-xs font-mono text-zinc-500 uppercase tracking-widest block mb-2">Estimador de Eficiencia</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Calcula el tiempo y dinero que ahorras al mes</h2>
+        <span class="text-xs font-mono text-[#C6A463] uppercase tracking-widest block mb-2">Estimador de Eficiencia</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#F5F3EF] tracking-tight">Calcula el tiempo y dinero que ahorras al mes</h2>
         <p class="text-zinc-400 text-xs mt-2">Mueve el control para estimar el impacto de automatizar consultas y pedidos en tu negocio.</p>
       </div>
 
       <div class="card-solid p-6 sm:p-8 rounded-lg max-w-2xl mx-auto">
         <label for="customersRange" class="block text-xs font-mono text-zinc-300 mb-4">
-          Clientes / pedidos atendidos al mes: <span id="customersValue" class="text-white font-bold ml-1 text-sm">150</span>
+          Clientes / pedidos atendidos al mes: <span id="customersValue" class="text-[#C6A463] font-bold ml-1 text-sm">150</span>
         </label>
-        <input type="range" id="customersRange" min="10" max="1000" step="10" value="150" class="w-full h-1.5 bg-zinc-800 rounded appearance-none cursor-pointer accent-emerald-500 mb-8">
+        <input type="range" id="customersRange" min="10" max="1000" step="10" value="150" class="w-full h-1.5 bg-[#2A2825] rounded appearance-none cursor-pointer accent-emerald-500 mb-8">
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-center">
-          <div class="p-4 bg-zinc-950 rounded border border-zinc-800">
-            <span class="block text-[11px] text-zinc-500 font-mono uppercase">Tiempo Ahorrado</span>
-            <span id="hoursSaved" class="block text-2xl font-bold text-zinc-100 mt-1 font-mono">37.5 hrs</span>
+          <div class="p-4 bg-[#0D0C0B] rounded border border-[#2A2825]">
+            <span class="block text-[11px] text-zinc-400 font-mono uppercase">Tiempo Ahorrado</span>
+            <span id="hoursSaved" class="block text-2xl font-bold text-[#F5F3EF] mt-1 font-mono">37.5 hrs</span>
             <span class="block text-[10px] text-zinc-500 mt-1 font-mono">/ mes</span>
           </div>
-          <div class="p-4 bg-zinc-950 rounded border border-zinc-800">
-            <span class="block text-[11px] text-zinc-500 font-mono uppercase">Equivalente Económico</span>
+          <div class="p-4 bg-[#0D0C0B] rounded border border-[#2A2825]">
+            <span class="block text-[11px] text-zinc-400 font-mono uppercase">Equivalente Económico</span>
             <span id="moneySaved" class="block text-2xl font-bold text-emerald-400 mt-1 font-mono">$5,625 MXN</span>
             <span class="block text-[10px] text-zinc-500 mt-1 font-mono">/ mes (Base $150 MXN/hr)</span>
           </div>
         </div>
 
         <div class="mt-6 text-center">
-          <a id="roiWhatsappBtn" href="https://wa.me/525931269253?text=Hola%20Xaol,%20vi%20que%20puedo%20ahorrar%2037.5%20horas%20al%20mes.%20Me%20interesa%20automatizar%20mi%20negocio." target="_blank" class="inline-flex items-center justify-center px-6 py-3 rounded bg-zinc-100 hover:bg-white text-zinc-950 text-xs font-bold transition gap-2">
+          <a id="roiWhatsappBtn" href="https://wa.me/525931269253?text=Hola%20XAOL,%20vi%20que%20puedo%20ahorrar%2037.5%20horas%20al%20mes.%20Me%20interesa%20automatizar%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-6 py-3 rounded bg-emerald-500 hover:bg-emerald-400 text-[#0D0C0B] text-xs font-bold transition gap-2">
             <span>Quiero automatizar mi negocio</span>
             <span class="font-mono">↗</span>
           </a>
@@ -337,44 +375,44 @@
   </section>
 
   <!-- SECCIÓN: PORTAFOLIO Y DEMOS EN VIVO -->
-  <section id="portafolio" class="py-20 bg-[#0c0c0e] border-b border-zinc-800">
+  <section id="portafolio" class="py-20 bg-[#161513]/50 border-b border-[#2A2825]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
         <div>
-          <span class="text-xs font-mono text-zinc-500 uppercase tracking-widest block mb-2">Demostraciones Funcionales</span>
-          <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Demos interactivas listas para probar</h2>
+          <span class="text-xs font-mono text-[#C6A463] uppercase tracking-widest block mb-2">Demostraciones Funcionales</span>
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#F5F3EF] tracking-tight">6 demos interactivas listas para probar</h2>
           <p class="text-zinc-400 text-xs mt-1">Sistemas reales ejecutándose en tu navegador, sin capturas estáticas.</p>
         </div>
-        <div class="text-xs font-mono text-zinc-500">
+        <div class="text-xs font-mono text-zinc-400">
           Haz clic en cualquier demo para abrir el visor interactivo →
         </div>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        
+
         <!-- Demo 1: PyME Manager -->
         <div class="card-solid rounded-lg p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-3 text-xs font-mono">
-              <span class="px-2 py-0.5 rounded bg-zinc-800 text-zinc-300 text-[10px]">
+              <span class="px-2 py-0.5 rounded bg-[#1D1B18] text-[#C6A463] border border-[#2A2825] text-[10px]">
                 SISTEMA INTERNO SQL
               </span>
               <span class="text-emerald-400 text-[11px]">✓ Funcional en navegador</span>
             </div>
-            <h3 class="text-lg font-bold text-white mb-2">PyME Manager: Control de Inventario & Pedidos</h3>
+            <h3 class="text-lg font-bold text-[#F5F3EF] mb-2">PyME Manager: Control de Inventario & Pedidos</h3>
             <p class="text-zinc-400 text-xs font-sans leading-relaxed mb-4">
-              Simulador real de cómo una distribuidora, refaccionaria o comercio consulta stock, recibe alertas de existencias bajas y registra ventas rápidas con código SQL detrás.
+              Simulador real de cómo una distribuidora, refaccionaria o comercio consulta stock, recibe alertas de existencias bajas y registra ventas rápidas con arquitectura SQL detrás.
             </p>
-            <div class="bg-zinc-950 p-3 rounded border border-zinc-800 text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
+            <div class="bg-[#0D0C0B] p-3 rounded border border-[#2A2825] text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
               <div class="text-zinc-200">• Búsqueda por SKU y categoría en vivo</div>
               <div>• Alertas automáticas de stock mínimo</div>
-              <div>• Visor de arquitectura de tablas relacionales</div>
+              <div>• Esquema 3NF y aritmética integer-cents</div>
             </div>
           </div>
-          <div class="pt-4 border-t border-zinc-800 flex items-center justify-between">
-            <span class="text-[11px] font-mono text-zinc-500">Desarrollo XAOL Studio</span>
-            <a href="./demo/pyme-manager.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-zinc-100 hover:bg-white text-zinc-950 text-xs font-bold transition flex items-center gap-1.5">
+          <div class="pt-4 border-t border-[#2A2825] flex items-center justify-between">
+            <span class="text-[11px] font-mono text-zinc-400">Desarrollo XAOL Studio</span>
+            <a href="./demo/pyme-manager.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-[#C6A463] hover:bg-[#D9BC7E] text-[#0D0C0B] text-xs font-bold transition flex items-center gap-1.5">
               <span>Abrir Demo</span>
               <span class="font-mono">↗</span>
             </a>
@@ -385,24 +423,24 @@
         <div class="card-solid rounded-lg p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-3 text-xs font-mono">
-              <span class="px-2 py-0.5 rounded bg-zinc-800 text-zinc-300 text-[10px]">
+              <span class="px-2 py-0.5 rounded bg-[#1D1B18] text-[#C6A463] border border-[#2A2825] text-[10px]">
                 CAPTACIÓN DE CLIENTES
               </span>
               <span class="text-emerald-400 text-[11px]">✓ Conversión a WhatsApp</span>
             </div>
-            <h3 class="text-lg font-bold text-white mb-2">MediCitas Pro: Portal de Citas Médicas / Dentales</h3>
+            <h3 class="text-lg font-bold text-[#F5F3EF] mb-2">MediCitas Pro: Portal de Citas Médicas / Dentales</h3>
             <p class="text-zinc-400 text-xs font-sans leading-relaxed mb-4">
               Página de captación para clínicas, dentistas, talleres o despachos. El cliente elige servicio, día y horario, y la cita llega armada directamente al WhatsApp del negocio.
             </p>
-            <div class="bg-zinc-950 p-3 rounded border border-zinc-800 text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
+            <div class="bg-[#0D0C0B] p-3 rounded border border-[#2A2825] text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
               <div class="text-zinc-200">• Formulario sin fricción móvil-first</div>
               <div>• Mensaje dinámico pre-armado a WhatsApp</div>
-              <div>• Velocidad de carga ultrarrápida (&lt;0.5s)</div>
+              <div>• Vista operativa para el dueño del negocio</div>
             </div>
           </div>
-          <div class="pt-4 border-t border-zinc-800 flex items-center justify-between">
-            <span class="text-[11px] font-mono text-zinc-500">Desarrollo XAOL Studio</span>
-            <a href="./demo/citas-servicios.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-zinc-100 hover:bg-white text-zinc-950 text-xs font-bold transition flex items-center gap-1.5">
+          <div class="pt-4 border-t border-[#2A2825] flex items-center justify-between">
+            <span class="text-[11px] font-mono text-zinc-400">Desarrollo XAOL Studio</span>
+            <a href="./demo/citas-servicios.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-[#C6A463] hover:bg-[#D9BC7E] text-[#0D0C0B] text-xs font-bold transition flex items-center gap-1.5">
               <span>Abrir Demo</span>
               <span class="font-mono">↗</span>
             </a>
@@ -413,24 +451,24 @@
         <div class="card-solid rounded-lg p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-3 text-xs font-mono">
-              <span class="px-2 py-0.5 rounded bg-zinc-800 text-zinc-300 text-[10px]">
+              <span class="px-2 py-0.5 rounded bg-[#1D1B18] text-[#C6A463] border border-[#2A2825] text-[10px]">
                 PUNTO DE VENTA & MOSTRADOR
               </span>
               <span class="text-emerald-400 text-[11px]">✓ Cotizador Express</span>
             </div>
-            <h3 class="text-lg font-bold text-white mb-2">AutoQuote Pro: Cotizador Rápido de Refacciones</h3>
+            <h3 class="text-lg font-bold text-[#F5F3EF] mb-2">AutoQuote Pro: Cotizador Rápido de Refacciones</h3>
             <p class="text-zinc-400 text-xs font-sans leading-relaxed mb-4">
-              Terminal de mostrador para refaccionarias, ferreterías y talleres. Búsqueda por vehículo o SKU, cambio de tarifa (Público vs. Taller) y exportación a WhatsApp en 5 segundos.
+              Terminal de mostrador para refaccionarias, ferreterías y talleres. Búsqueda por vehículo o SKU, cambio de tarifa (Público vs. Taller) y exportación a WhatsApp en segundos.
             </p>
-            <div class="bg-zinc-950 p-3 rounded border border-zinc-800 text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
+            <div class="bg-[#0D0C0B] p-3 rounded border border-[#2A2825] text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
               <div class="text-zinc-200">• Catálogo instantáneo con filtros de vehículo</div>
               <div>• Tarifas diferenciadas por cliente</div>
               <div>• Exportación inmediata a mensaje de WhatsApp</div>
             </div>
           </div>
-          <div class="pt-4 border-t border-zinc-800 flex items-center justify-between">
-            <span class="text-[11px] font-mono text-zinc-500">Desarrollo XAOL Studio</span>
-            <a href="./demo/cotizador-refaccionaria.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-zinc-100 hover:bg-white text-zinc-950 text-xs font-bold transition flex items-center gap-1.5">
+          <div class="pt-4 border-t border-[#2A2825] flex items-center justify-between">
+            <span class="text-[11px] font-mono text-zinc-400">Desarrollo XAOL Studio</span>
+            <a href="./demo/cotizador-refaccionaria.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-[#C6A463] hover:bg-[#D9BC7E] text-[#0D0C0B] text-xs font-bold transition flex items-center gap-1.5">
               <span>Abrir Demo</span>
               <span class="font-mono">↗</span>
             </a>
@@ -441,24 +479,80 @@
         <div class="card-solid rounded-lg p-6 flex flex-col justify-between">
           <div>
             <div class="flex items-center justify-between mb-3 text-xs font-mono">
-              <span class="px-2 py-0.5 rounded bg-zinc-800 text-zinc-300 text-[10px]">
+              <span class="px-2 py-0.5 rounded bg-[#1D1B18] text-[#C6A463] border border-[#2A2825] text-[10px]">
                 RESTAURANTES & COMIDA
               </span>
               <span class="text-emerald-400 text-[11px]">✓ 0% Comisión a Apps</span>
             </div>
-            <h3 class="text-lg font-bold text-white mb-2">FoodOrder Pro: Menú QR & Pedidos Directos</h3>
+            <h3 class="text-lg font-bold text-[#F5F3EF] mb-2">FoodOrder Pro: Menú QR & Pedidos Directos</h3>
             <p class="text-zinc-400 text-xs font-sans leading-relaxed mb-4">
               Menú interactivo para restaurantes, cafeterías y taquerías. El comensal escanea el QR en mesa o pide a domicilio sin descargar apps. La orden llega formateada a la cocina vía WhatsApp.
             </p>
-            <div class="bg-zinc-950 p-3 rounded border border-zinc-800 text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
+            <div class="bg-[#0D0C0B] p-3 rounded border border-[#2A2825] text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
               <div class="text-zinc-200">• Modo mesa o entrega a domicilio</div>
               <div>• Carrito interactivo con notas de platillo</div>
               <div>• Cero comisiones a plataformas de terceros</div>
             </div>
           </div>
-          <div class="pt-4 border-t border-zinc-800 flex items-center justify-between">
-            <span class="text-[11px] font-mono text-zinc-500">Desarrollo XAOL Studio</span>
-            <a href="./demo/restaurante-pedidos.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-zinc-100 hover:bg-white text-zinc-950 text-xs font-bold transition flex items-center gap-1.5">
+          <div class="pt-4 border-t border-[#2A2825] flex items-center justify-between">
+            <span class="text-[11px] font-mono text-zinc-400">Desarrollo XAOL Studio</span>
+            <a href="./demo/restaurante-pedidos.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-[#C6A463] hover:bg-[#D9BC7E] text-[#0D0C0B] text-xs font-bold transition flex items-center gap-1.5">
+              <span>Abrir Demo</span>
+              <span class="font-mono">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Demo 5: CFDI Sentinel -->
+        <div class="card-solid rounded-lg p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3 text-xs font-mono">
+              <span class="px-2 py-0.5 rounded bg-[#611624]/45 text-rose-200 border border-[#611624] text-[10px]">
+                AUDITORÍA FISCAL SAT · ART. 69-B
+              </span>
+              <span class="text-emerald-400 text-[11px]">✓ 100% en navegador</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#F5F3EF] mb-2">CFDI Sentinel: Auditor CFDI 4.0 & Lista Negra Art. 69-B</h3>
+            <p class="text-zinc-400 text-xs font-sans leading-relaxed mb-4">
+              Auditor local de comprobantes fiscales CFDI 4.0 para despachos contables y PyMEs. Valida estructura e impuestos sin enviar tus XMLs a servidores externos.
+            </p>
+            <div class="bg-[#0D0C0B] p-3 rounded border border-[#2A2825] text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
+              <div class="text-zinc-200">• Validación aritmética Anexo 20 (Subtotal + IVA)</div>
+              <div>• Cruce O(1) contra lista negra EFOS Art. 69-B</div>
+              <div>• Procesamiento local sin subir facturas a servidores</div>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-[#2A2825] flex items-center justify-between">
+            <span class="text-[11px] font-mono text-zinc-400">Herramienta de validación técnica</span>
+            <a href="./demo/sat-sentinel.html" onclick="openDemoModal(event, this.href)" class="px-4 py-2 rounded bg-[#C6A463] hover:bg-[#D9BC7E] text-[#0D0C0B] text-xs font-bold transition flex items-center gap-1.5">
+              <span>Abrir Demo</span>
+              <span class="font-mono">↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Demo 6: Nomina Matrix -->
+        <div class="card-solid rounded-lg p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-3 text-xs font-mono">
+              <span class="px-2 py-0.5 rounded bg-[#1D1B18] text-[#C6A463] border border-[#2A2825] text-[10px]">
+                NÓMINA & IMSS 2026
+              </span>
+              <span class="text-emerald-400 text-[11px]">✓ Cálculo en vivo</span>
+            </div>
+            <h3 class="text-lg font-bold text-[#F5F3EF] mb-2">Nomina Matrix: Ingeniería Inversa Neto-a-Bruto & IMSS 2026</h3>
+            <p class="text-zinc-400 text-xs font-sans leading-relaxed mb-4">
+              Simulador de nómina mexicana que calcula el salario bruto exacto desde un sueldo neto pactado e incluye carga patronal real IMSS, Infonavit e ISN directo en navegador.
+            </p>
+            <div class="bg-[#0D0C0B] p-3 rounded border border-[#2A2825] text-[11px] font-mono text-zinc-400 mb-4 space-y-1">
+              <div class="text-zinc-200">• Solver numérico por bisección (&lt; 25 iteraciones, &lt; $0.005 MXN)</div>
+              <div>• ISR Art. 96 + 5 ramas IMSS 2026 + costo real patronal</div>
+              <div>• Simulador técnico de finiquito y liquidación LFT</div>
+            </div>
+          </div>
+          <div class="pt-4 border-t border-[#2A2825] flex items-center justify-between">
+            <span class="text-[11px] font-mono text-zinc-400">Simulador técnico · XAOL</span>
+            <a href="https://nomina-matrix-one.vercel.app" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded bg-[#C6A463] hover:bg-[#D9BC7E] text-[#0D0C0B] text-xs font-bold transition flex items-center gap-1.5">
               <span>Abrir Demo</span>
               <span class="font-mono">↗</span>
             </a>
@@ -471,59 +565,59 @@
   </section>
 
   <!-- COTIZADOR RÁPIDO INTERACTIVO -->
-  <section id="cotizador" class="py-20 bg-[#09090b] border-b border-zinc-800">
+  <section id="cotizador" class="py-20 bg-[#0D0C0B] border-b border-[#2A2825]">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="text-center mb-10 max-w-xl mx-auto">
-        <span class="text-xs font-mono text-zinc-500 uppercase tracking-widest block mb-2">Cotizador Transparente</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Presupuesto en Pesos Mexicanos (MXN)</h2>
-        <p class="text-zinc-400 text-xs mt-2">Selecciona el paquete base y módulos necesarios para ver el costo exacto y tiempo de entrega.</p>
+        <span class="text-xs font-mono text-[#C6A463] uppercase tracking-widest block mb-2">Paquetes de Arranque</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#F5F3EF] tracking-tight">Presupuesto en Pesos Mexicanos (MXN)</h2>
+        <p class="text-zinc-400 text-xs mt-2">Paquetes productizados de arranque con alcance cerrado para negocios y PyMEs en México.</p>
       </div>
 
       <div class="card-solid rounded-lg p-6 sm:p-8">
-        
+
         <!-- Selector de Paquete Principal -->
         <div class="mb-6">
-          <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-3">1. Selecciona el servicio base:</label>
-          
+          <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-3">1. Selecciona el paquete base de arranque:</label>
+
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-            
-            <label class="cursor-pointer border border-zinc-800 rounded-lg p-4 flex flex-col justify-between transition bg-zinc-950 hover:border-zinc-700 has-[:checked]:border-emerald-500 has-[:checked]:bg-zinc-900">
+
+            <label class="cursor-pointer border border-[#2A2825] rounded-lg p-4 flex flex-col justify-between transition bg-[#0D0C0B] hover:border-[#C6A463]/50 has-[:checked]:border-[#C6A463] has-[:checked]:bg-[#1D1B18]">
               <input type="radio" name="serviceOption" value="landing" class="sr-only" checked onchange="recalculatePrice()">
               <div>
                 <span class="text-[10px] font-mono text-zinc-400 uppercase font-bold block mb-1">Para captar clientes</span>
-                <h4 class="text-sm font-bold text-white">Web de Captación</h4>
+                <h4 class="text-sm font-bold text-[#F5F3EF]">Web de Captación</h4>
                 <p class="text-[11px] text-zinc-400 mt-1 font-sans">Una página rápida con botón directo a WhatsApp y mapa en Google.</p>
               </div>
-              <div class="mt-4 pt-3 border-t border-zinc-800 flex items-baseline justify-between font-mono">
-                <span class="text-xs text-zinc-500">Inversión:</span>
-                <span class="text-sm font-bold text-white">$1,950 MXN</span>
+              <div class="mt-4 pt-3 border-t border-[#2A2825] flex items-baseline justify-between font-mono">
+                <span class="text-xs text-zinc-400">Inversión:</span>
+                <span class="text-sm font-bold text-[#F5F3EF]">$1,950 MXN</span>
               </div>
             </label>
 
-            <label class="cursor-pointer border border-zinc-800 rounded-lg p-4 flex flex-col justify-between transition bg-zinc-950 hover:border-zinc-700 has-[:checked]:border-emerald-500 has-[:checked]:bg-zinc-900">
+            <label class="cursor-pointer border border-[#2A2825] rounded-lg p-4 flex flex-col justify-between transition bg-[#0D0C0B] hover:border-[#C6A463]/50 has-[:checked]:border-[#C6A463] has-[:checked]:bg-[#1D1B18]">
               <input type="radio" name="serviceOption" value="pyme_system" class="sr-only" onchange="recalculatePrice()">
               <div>
-                <span class="text-[10px] font-mono text-emerald-400 uppercase font-bold block mb-1">Recomendado PyME</span>
-                <h4 class="text-sm font-bold text-white">Sistema PyME SQL</h4>
+                <span class="text-[10px] font-mono text-[#C6A463] uppercase font-bold block mb-1">Recomendado PyME</span>
+                <h4 class="text-sm font-bold text-[#F5F3EF]">Sistema PyME SQL</h4>
                 <p class="text-[11px] text-zinc-400 mt-1 font-sans">Panel privado para control de existencias, ventas del día y pedidos.</p>
               </div>
-              <div class="mt-4 pt-3 border-t border-zinc-800 flex items-baseline justify-between font-mono">
-                <span class="text-xs text-zinc-500">Inversión:</span>
-                <span class="text-sm font-bold text-white">$4,800 MXN</span>
+              <div class="mt-4 pt-3 border-t border-[#2A2825] flex items-baseline justify-between font-mono">
+                <span class="text-xs text-zinc-400">Inversión:</span>
+                <span class="text-sm font-bold text-[#F5F3EF]">$4,800 MXN</span>
               </div>
             </label>
 
-            <label class="cursor-pointer border border-zinc-800 rounded-lg p-4 flex flex-col justify-between transition bg-zinc-950 hover:border-zinc-700 has-[:checked]:border-emerald-500 has-[:checked]:bg-zinc-900">
+            <label class="cursor-pointer border border-[#2A2825] rounded-lg p-4 flex flex-col justify-between transition bg-[#0D0C0B] hover:border-[#C6A463]/50 has-[:checked]:border-[#C6A463] has-[:checked]:bg-[#1D1B18]">
               <input type="radio" name="serviceOption" value="full_pack" class="sr-only" onchange="recalculatePrice()">
               <div>
                 <span class="text-[10px] font-mono text-zinc-400 uppercase font-bold block mb-1">Solución completa</span>
-                <h4 class="text-sm font-bold text-white">Web + Sistema Interno</h4>
+                <h4 class="text-sm font-bold text-[#F5F3EF]">Web + Sistema Interno</h4>
                 <p class="text-[11px] text-zinc-400 mt-1 font-sans">Página web para vender + panel administrativo para tu equipo.</p>
               </div>
-              <div class="mt-4 pt-3 border-t border-zinc-800 flex items-baseline justify-between font-mono">
-                <span class="text-xs text-zinc-500">Inversión:</span>
-                <span class="text-sm font-bold text-white">$6,900 MXN</span>
+              <div class="mt-4 pt-3 border-t border-[#2A2825] flex items-baseline justify-between font-mono">
+                <span class="text-xs text-zinc-400">Inversión:</span>
+                <span class="text-sm font-bold text-[#F5F3EF]">$6,900 MXN</span>
               </div>
             </label>
 
@@ -534,35 +628,35 @@
         <div class="mb-8">
           <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-3">2. Agrega módulos opcionales si los requieres:</label>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
-            
-            <label class="cursor-pointer border border-zinc-800 rounded p-3 flex items-center gap-3 bg-zinc-950 hover:border-zinc-700 has-[:checked]:border-emerald-500/60 has-[:checked]:bg-zinc-900">
-              <input type="checkbox" id="add_whatsapp_deep" class="rounded text-emerald-500 focus:ring-0 bg-zinc-900 border-zinc-700" onchange="recalculatePrice()">
+
+            <label class="cursor-pointer border border-[#2A2825] rounded p-3 flex items-center gap-3 bg-[#0D0C0B] hover:border-[#C6A463]/50 has-[:checked]:border-[#C6A463] has-[:checked]:bg-[#1D1B18]">
+              <input type="checkbox" id="add_whatsapp_deep" class="rounded text-emerald-500 focus:ring-0 bg-[#161513] border-[#2A2825]" onchange="recalculatePrice()">
               <div>
-                <span class="text-zinc-200 font-medium block">Mensajes dinámicos por WhatsApp (+ $350 MXN)</span>
+                <span class="text-[#F5F3EF] font-medium block">Mensajes dinámicos por WhatsApp (+ $350 MXN)</span>
                 <span class="text-[10px] text-zinc-400 font-sans">El mensaje llega al WhatsApp del negocio con el producto o servicio exacto.</span>
               </div>
             </label>
 
-            <label class="cursor-pointer border border-zinc-800 rounded p-3 flex items-center gap-3 bg-zinc-950 hover:border-zinc-700 has-[:checked]:border-emerald-500/60 has-[:checked]:bg-zinc-900">
-              <input type="checkbox" id="add_excel_reports" class="rounded text-emerald-500 focus:ring-0 bg-zinc-900 border-zinc-700" onchange="recalculatePrice()">
+            <label class="cursor-pointer border border-[#2A2825] rounded p-3 flex items-center gap-3 bg-[#0D0C0B] hover:border-[#C6A463]/50 has-[:checked]:border-[#C6A463] has-[:checked]:bg-[#1D1B18]">
+              <input type="checkbox" id="add_excel_reports" class="rounded text-emerald-500 focus:ring-0 bg-[#161513] border-[#2A2825]" onchange="recalculatePrice()">
               <div>
-                <span class="text-zinc-200 font-medium block">Exportación a Excel / PDF (+ $500 MXN)</span>
+                <span class="text-[#F5F3EF] font-medium block">Exportación a Excel / PDF (+ $500 MXN)</span>
                 <span class="text-[10px] text-zinc-400 font-sans">Genera reportes de ventas o inventario descargables para tu contador.</span>
               </div>
             </label>
 
-            <label class="cursor-pointer border border-zinc-800 rounded p-3 flex items-center gap-3 bg-zinc-950 hover:border-zinc-700 has-[:checked]:border-emerald-500/60 has-[:checked]:bg-zinc-900">
-              <input type="checkbox" id="add_multi_roles" class="rounded text-emerald-500 focus:ring-0 bg-zinc-900 border-zinc-700" onchange="recalculatePrice()">
+            <label class="cursor-pointer border border-[#2A2825] rounded p-3 flex items-center gap-3 bg-[#0D0C0B] hover:border-[#C6A463]/50 has-[:checked]:border-[#C6A463] has-[:checked]:bg-[#1D1B18]">
+              <input type="checkbox" id="add_multi_roles" class="rounded text-emerald-500 focus:ring-0 bg-[#161513] border-[#2A2825]" onchange="recalculatePrice()">
               <div>
-                <span class="text-zinc-200 font-medium block">Roles de Usuario y Permisos (+ $600 MXN)</span>
+                <span class="text-[#F5F3EF] font-medium block">Roles de Usuario y Permisos (+ $600 MXN)</span>
                 <span class="text-[10px] text-zinc-400 font-sans">Diferencia lo que puede ver el dueño, el cajero o el bodeguero.</span>
               </div>
             </label>
 
-            <label class="cursor-pointer border border-zinc-800 rounded p-3 flex items-center gap-3 bg-zinc-950 hover:border-zinc-700 has-[:checked]:border-emerald-500/60 has-[:checked]:bg-zinc-900">
-              <input type="checkbox" id="add_express_delivery" class="rounded text-emerald-500 focus:ring-0 bg-zinc-900 border-zinc-700" onchange="recalculatePrice()">
+            <label class="cursor-pointer border border-[#2A2825] rounded p-3 flex items-center gap-3 bg-[#0D0C0B] hover:border-[#C6A463]/50 has-[:checked]:border-[#C6A463] has-[:checked]:bg-[#1D1B18]">
+              <input type="checkbox" id="add_express_delivery" class="rounded text-emerald-500 focus:ring-0 bg-[#161513] border-[#2A2825]" onchange="recalculatePrice()">
               <div>
-                <span class="text-zinc-200 font-medium block">Entrega Prioritaria Express (+ $750 MXN)</span>
+                <span class="text-[#F5F3EF] font-medium block">Entrega Prioritaria Express (+ $750 MXN)</span>
                 <span class="text-[10px] text-zinc-400 font-sans">Entrega del proyecto funcional en menos de 96 horas.</span>
               </div>
             </label>
@@ -571,10 +665,10 @@
         </div>
 
         <!-- Recuadro de Total y Botón de WhatsApp -->
-        <div class="p-6 rounded border border-zinc-800 bg-zinc-950 flex flex-col sm:flex-row items-center justify-between gap-5">
+        <div class="p-6 rounded border border-[#2A2825] bg-[#0D0C0B] flex flex-col sm:flex-row items-center justify-between gap-5">
           <div>
-            <span class="text-[11px] font-mono uppercase tracking-wider text-zinc-500 block">Presupuesto Final Estimado:</span>
-            <div class="text-3xl font-bold text-white mt-0.5 font-mono" id="displayTotalPrice">
+            <span class="text-[11px] font-mono uppercase tracking-wider text-zinc-400 block">Presupuesto Final Estimado:</span>
+            <div class="text-3xl font-bold text-[#F5F3EF] mt-0.5 font-mono" id="displayTotalPrice">
               $1,950 MXN
             </div>
             <p class="text-[11px] text-zinc-400 mt-1 font-mono" id="displayTotalDays">
@@ -582,80 +676,93 @@
             </p>
           </div>
 
-          <a id="btnQuoteWhatsapp" href="https://wa.me/525931269253" target="_blank" class="w-full sm:w-auto px-6 py-3.5 rounded bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2">
+          <a id="btnQuoteWhatsapp" href="https://wa.me/525931269253" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-6 py-3.5 rounded bg-emerald-500 hover:bg-emerald-400 text-[#0D0C0B] font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2">
             <span>Pedir Esta Propuesta por WhatsApp</span>
             <span class="font-mono">↗</span>
           </a>
         </div>
 
-        <div class="mt-4 flex flex-wrap items-center justify-between text-[11px] text-zinc-500 font-mono">
-          <span>✓ Garantía: Si el primer prototipo no te convence, no pagas el resto.</span>
-          <span>Aceptamos Transferencia (SPEI), Tarjeta y Efectivo</span>
+        <!-- Regla de Alcance Cerrado -->
+        <div class="mt-4 pt-3 border-t border-[#2A2825] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-[11px] text-zinc-400 font-mono">
+          <span><span class="text-emerald-400">✓</span> Alcance cerrado + 1 ronda de ajustes incluida + entrega total de código fuente.</span>
+          <span class="text-zinc-500">Módulos fuera de paquete o cambios adicionales se cotizan por separado.</span>
         </div>
 
+      </div>
+
+      <!-- Diagnóstico Técnico a Medida (Fase 2 / Proyectos Custom) -->
+      <div class="mt-5 p-5 rounded-lg border border-[#2A2825] bg-[#161513] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div>
+          <p class="text-xs sm:text-sm font-bold text-[#F5F3EF]">¿Necesitas un sistema a medida, integración SAT/CFDI, app móvil o automatización con IA?</p>
+          <p class="text-[11px] text-zinc-400 mt-1">Para proyectos fuera de paquete realizamos un diagnóstico técnico de requerimientos y presupuesto personalizado.</p>
+        </div>
+        <a href="https://wa.me/525931269253?text=Hola%20XAOL%2C%20necesito%20un%20Diagn%C3%B3stico%20T%C3%A9cnico%20a%20Medida%20para%20mi%20empresa." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto shrink-0 px-5 py-3 rounded bg-[#C6A463] hover:bg-[#D9BC7E] text-[#0D0C0B] font-bold text-xs uppercase tracking-wider transition flex items-center justify-center gap-2">
+          <span>Solicitar Diagnóstico Técnico</span>
+          <span class="font-mono">↗</span>
+        </a>
       </div>
 
     </div>
   </section>
 
-  <!-- SECCIÓN: EQUIPO DE INGENIERÍA -->
-  <section id="equipo" class="py-20 bg-[#0c0c0e] border-b border-zinc-800">
+  <!-- SECCIÓN: FUNDADOR Y OPERACIÓN -->
+  <section id="equipo" class="py-20 bg-[#161513]/50 border-b border-[#2A2825]">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      
+
       <div class="max-w-xl mb-12">
-        <span class="text-xs font-mono text-zinc-500 uppercase tracking-widest block mb-2">Equipo Fundador</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Quiénes programan tu solución</h2>
-        <p class="text-zinc-400 text-xs mt-2">Estudiantes de la Licenciatura en Informática en la UNAM (FES Cuautitlán Campo 4).</p>
+        <span class="text-xs font-mono text-[#C6A463] uppercase tracking-widest block mb-2">Fundador y Operación</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#F5F3EF] tracking-tight">Quién lidera tu proyecto</h2>
+        <p class="text-zinc-400 text-xs mt-2">Dirección técnica directa sin ejecutivos de cuenta intermediarios.</p>
       </div>
 
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-        
-        <!-- Ian Miguel Delgado Huitron -->
+
+        <!-- Card 1: Ian Miguel Delgado Huitron -->
         <div class="card-solid p-6 rounded-lg flex flex-col justify-between">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="w-10 h-10 rounded bg-zinc-800 border border-zinc-700 flex items-center justify-center font-mono font-bold text-zinc-200 text-sm">
+              <span class="w-10 h-10 rounded bg-[#0D0C0B] border border-[#C6A463]/50 flex items-center justify-center font-mono font-bold text-[#C6A463] text-sm">
                 IH
               </span>
-              <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-zinc-800 text-zinc-400 border border-zinc-700">UNAM C4</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-[#1D1B18] text-zinc-300 border border-[#2A2825]">UNAM C4</span>
             </div>
-            
-            <h3 class="text-base font-bold text-white">Ian Miguel Delgado Huitrón</h3>
-            <p class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">Co-Fundador · Frontend, Datos & SAT</p>
+
+            <h3 class="text-base font-bold text-[#F5F3EF]">Ian Miguel Delgado Huitrón</h3>
+            <p class="text-[11px] font-mono text-[#C6A463] uppercase tracking-wider">Fundador & Líder Técnico · Arquitectura, Datos & SAT</p>
 
             <p class="text-xs text-zinc-400 font-sans leading-relaxed">
-              Especializado en interfaces móviles, captura de leads, pipelines de datos en Python/DuckDB y arquitectura fiscal SAT (CFDI 4.0 / Anexo 20).
+              Informática en la UNAM (FES Cuautitlán). Especializado en interfaces de captación, bases de datos SQL, pipelines en Python e ingeniería fiscal SAT (CFDI 4.0 / IMSS 2026).
             </p>
           </div>
 
-          <div class="pt-4 border-t border-zinc-800/80 mt-4 flex items-center justify-between text-xs font-mono">
-            <a href="https://wa.me/525931269253" target="_blank" class="text-emerald-400 hover:underline">+52 593 126 9253</a>
-            <a href="https://github.com/iamhuitron" target="_blank" class="text-zinc-400 hover:text-white">GitHub ↗</a>
+          <div class="pt-4 border-t border-[#2A2825] mt-4 flex items-center justify-between text-xs font-mono">
+            <a href="https://wa.me/525931269253" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">+52 593 126 9253</a>
+            <a href="https://github.com/Xaol-Studio" target="_blank" rel="noopener noreferrer" class="text-[#C6A463] hover:underline">GitHub XAOL ↗</a>
           </div>
         </div>
 
-        <!-- Jorge Alberto Barrios Rosas -->
+        <!-- Card 2: Red de Colaboración Especializada -->
         <div class="card-solid p-6 rounded-lg flex flex-col justify-between">
           <div class="space-y-3">
             <div class="flex items-center justify-between">
-              <span class="w-10 h-10 rounded bg-zinc-800 border border-zinc-700 flex items-center justify-center font-mono font-bold text-zinc-200 text-sm">
-                JB
+              <span class="w-10 h-10 rounded bg-[#0D0C0B] border border-[#C6A463]/50 flex items-center justify-center font-mono font-bold text-[#C6A463] text-sm">
+                X_
               </span>
-              <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-zinc-800 text-zinc-400 border border-zinc-700">UNAM C4</span>
+              <span class="px-2 py-0.5 rounded text-[10px] font-mono bg-[#1D1B18] text-zinc-300 border border-[#2A2825]">MODELO DE ESTUDIO</span>
             </div>
-            
-            <h3 class="text-base font-bold text-white">Jorge Alberto Barrios Rosas</h3>
-            <p class="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">Co-Fundador · Backend & Arquitectura SQL</p>
+
+            <h3 class="text-base font-bold text-[#F5F3EF]">Red de Colaboración Especializada</h3>
+            <p class="text-[11px] font-mono text-[#C6A463] uppercase tracking-wider">Modelo de Estudio · Especialistas por Proyecto</p>
 
             <p class="text-xs text-zinc-400 font-sans leading-relaxed">
-              Especializado en desarrollo backend, lógica de programación, bases de datos relacionales y optimización de servidores para PyMEs.
+              XAOL opera liderado directamente por su fundador e integra especialistas externos por módulo o proyecto cuando el alcance lo requiere, manteniendo un solo punto de contacto técnico, estándares de código y entrega garantizada.
             </p>
           </div>
 
-          <div class="pt-4 border-t border-zinc-800/80 mt-4 flex items-center justify-between text-xs font-mono">
-            <a href="https://wa.me/525528078594" target="_blank" class="text-emerald-400 hover:underline">+52 55 2807 8594</a>
-            <a href="https://github.com/GorchRosas" target="_blank" class="text-zinc-400 hover:text-white">GitHub ↗</a>
-              </div>
+          <div class="pt-4 border-t border-[#2A2825] mt-4 flex items-center justify-between text-xs font-mono text-zinc-400">
+            <span>Contacto único de ingeniería</span>
+            <span class="text-emerald-400">Código 100% auditable</span>
+          </div>
         </div>
 
       </div>
@@ -664,47 +771,47 @@
   </section>
 
   <!-- FAQ ACCORDION -->
-  <section id="faq" class="py-20 bg-[#09090b] border-b border-zinc-800">
+  <section id="faq" class="py-20 bg-[#0D0C0B] border-b border-[#2A2825]">
     <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-10 max-w-xl mx-auto">
-        <span class="text-xs font-mono text-zinc-500 uppercase tracking-widest block mb-2">Dudas Habituales</span>
-        <h2 class="text-2xl sm:text-3xl font-bold text-white tracking-tight">Preguntas frecuentes</h2>
+        <span class="text-xs font-mono text-[#C6A463] uppercase tracking-widest block mb-2">Dudas Habituales</span>
+        <h2 class="text-2xl sm:text-3xl font-bold text-[#F5F3EF] tracking-tight">Preguntas frecuentes</h2>
       </div>
 
       <div class="space-y-3">
-        <details class="group card-solid rounded-lg overflow-hidden transition-colors">
-          <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-sm text-zinc-200">
-            <span>¿Por qué preferir a ingenieros independientes frente a una agencia tradicional?</span>
-            <span class="transition group-open:rotate-180 text-zinc-500 group-open:text-white font-mono text-xs">
+        <details name="xaol-faq" class="group card-solid rounded-lg overflow-hidden transition-colors">
+          <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-sm text-[#F5F3EF]">
+            <span>¿Por qué trabajar con un estudio independiente de ingeniería frente a una agencia tradicional?</span>
+            <span class="transition group-open:rotate-180 text-zinc-400 group-open:text-[#C6A463] font-mono text-xs">
               ↓
             </span>
           </summary>
-          <div class="text-zinc-400 text-xs px-5 pb-5 leading-relaxed font-sans border-t border-zinc-800/60 pt-3">
-            Plataformas o agencias tradicionales te atan a pagar mensualidades de por vida. Con nosotros pagas el desarrollo y el software es tuyo para siempre, sin intermediarios. Hablas directo con quienes programan.
+          <div class="text-zinc-400 text-xs px-5 pb-5 leading-relaxed font-sans border-t border-[#2A2825] pt-3">
+            Las plataformas de renta o agencias tradicionales te atan a pagar mensualidades indefinidas y pasan tus requerimientos por ejecutivos comerciales. En XAOL Software Studio tratas directo con quien diseña y programa tu sistema, pagas el desarrollo con alcance cerrado y el código fuente es 100% tuyo.
           </div>
         </details>
 
-        <details class="group card-solid rounded-lg overflow-hidden transition-colors">
-          <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-sm text-zinc-200">
-            <span>¿Cuánto cuesta una página web o sistema?</span>
-            <span class="transition group-open:rotate-180 text-zinc-500 group-open:text-white font-mono text-xs">
+        <details name="xaol-faq" class="group card-solid rounded-lg overflow-hidden transition-colors">
+          <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-sm text-[#F5F3EF]">
+            <span>¿Cuánto cuesta una página web o un sistema a medida?</span>
+            <span class="transition group-open:rotate-180 text-zinc-400 group-open:text-[#C6A463] font-mono text-xs">
               ↓
             </span>
           </summary>
-          <div class="text-zinc-400 text-xs px-5 pb-5 leading-relaxed font-sans border-t border-zinc-800/60 pt-3">
-            Nuestros precios son honestos y transparentes: páginas de captación desde $1,950 MXN y sistemas PyME / SQL completos desde $4,800 MXN. Usa nuestro cotizador arriba para calcular el precio exacto con módulos adicionales.
+          <div class="text-zinc-400 text-xs px-5 pb-5 leading-relaxed font-sans border-t border-[#2A2825] pt-3">
+            Contamos con paquetes productizados de arranque con alcance cerrado desde $1,950 MXN para web de captación y desde $4,800 MXN para sistemas PyME SQL. Para sistemas a medida, automatización con IA o integraciones SAT/CFDI realizamos un diagnóstico técnico y cotización específica.
           </div>
         </details>
 
-        <details class="group card-solid rounded-lg overflow-hidden transition-colors">
-          <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-sm text-zinc-200">
-            <span>¿Cuál es el tiempo de entrega y cómo se paga?</span>
-            <span class="transition group-open:rotate-180 text-zinc-500 group-open:text-white font-mono text-xs">
+        <details name="xaol-faq" class="group card-solid rounded-lg overflow-hidden transition-colors">
+          <summary class="flex justify-between items-center font-medium cursor-pointer list-none p-5 text-sm text-[#F5F3EF]">
+            <span>¿Cuál es el tiempo de entrega y cómo se trabaja?</span>
+            <span class="transition group-open:rotate-180 text-zinc-400 group-open:text-[#C6A463] font-mono text-xs">
               ↓
             </span>
           </summary>
-          <div class="text-zinc-400 text-xs px-5 pb-5 leading-relaxed font-sans border-t border-zinc-800/60 pt-3">
-            El tiempo promedio es de 3 a 8 días hábiles. Se trabaja con 50% de anticipo al acordar requerimientos y 50% al entregar el software probado y funcionando a tu entera satisfacción.
+          <div class="text-zinc-400 text-xs px-5 pb-5 leading-relaxed font-sans border-t border-[#2A2825] pt-3">
+            Los paquetes productizados de arranque se entregan en promedio de 3 a 12 días hábiles según el alcance seleccionado. Se trabaja con 50% de anticipo al cerrar requerimientos y 50% al entregar el software probado y en funcionamiento, con 1 ronda de ajustes incluida.
           </div>
         </details>
       </div>
@@ -712,28 +819,31 @@
   </section>
 
   <!-- FOOTER -->
-  <footer class="mt-auto bg-zinc-950 py-10 text-xs text-zinc-500 border-t border-zinc-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6 font-mono text-[11px]">
-      
+  <footer class="mt-auto bg-[#0D0C0B] py-10 text-xs text-zinc-400 border-t border-[#2A2825]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-center justify-between gap-6 font-mono text-[11px]">
+
       <div class="flex items-center gap-3">
-        <div class="w-6 h-6 rounded bg-zinc-900 border border-zinc-700 text-zinc-200 flex items-center justify-center font-bold text-xs">
+        <div class="w-6 h-6 rounded bg-[#161513] border border-[#C6A463]/60 text-[#C6A463] flex items-center justify-center font-bold text-xs">
           X_
         </div>
         <div>
-          <span class="font-bold text-zinc-200">XAOL Software Studio</span>
+          <span class="font-bold text-[#F5F3EF]">XAOL Software Studio</span>
           <span class="text-zinc-500 ml-2">CDMX / Estado de México</span>
         </div>
       </div>
 
-      <div class="flex flex-wrap items-center gap-6">
-        <a href="#diferencia" class="hover:text-zinc-300 transition">Ventaja</a>
-        <a href="#portafolio" class="hover:text-zinc-300 transition">Demos</a>
-        <a href="#cotizador" class="hover:text-zinc-300 transition">Cotizador</a>
-        <a href="mailto:xaolstudio@gmail.com" class="hover:text-zinc-300 transition">xaolstudio@gmail.com</a>
-        <a href="https://wa.me/525931269253" target="_blank" class="text-emerald-400 hover:underline">+52 593 126 9253</a>
+      <div class="flex flex-wrap items-center justify-center gap-5">
+        <a href="#diferencia" class="hover:text-[#C6A463] transition">Ventaja</a>
+        <a href="#portafolio" class="hover:text-[#C6A463] transition">Demos</a>
+        <a href="#cotizador" class="hover:text-[#C6A463] transition">Cotizador</a>
+        <a href="https://www.instagram.com/xaol.mx/" target="_blank" rel="noopener noreferrer" class="hover:text-[#C6A463] transition">Instagram (@xaol.mx)</a>
+        <a href="https://www.tiktok.com/@xaol.mx" target="_blank" rel="noopener noreferrer" class="hover:text-[#C6A463] transition">TikTok (@xaol.mx)</a>
+        <a href="https://github.com/Xaol-Studio" target="_blank" rel="noopener noreferrer" class="hover:text-[#C6A463] transition">GitHub (@Xaol-Studio)</a>
+        <a href="mailto:xaolstudio@gmail.com" class="hover:text-[#C6A463] transition">xaolstudio@gmail.com</a>
+        <a href="https://wa.me/525931269253" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">+52 593 126 9253</a>
       </div>
 
-      <p class="text-zinc-600">© 2026 XAOL Studio. Código propio · UNAM FES Cuautitlán.</p>
+      <p class="text-zinc-500">© 2026 XAOL Software Studio · Código propio · CDMX / Estado de México.</p>
     </div>
   </footer>
 
@@ -797,7 +907,7 @@
       document.getElementById('displayTotalDays').innerHTML = `Tiempo de entrega: <strong>${days}</strong> · Anticipo del 50% al iniciar`;
 
       // Update WhatsApp URL
-      const msg = `Hola Ian! 👋 Acabo de revisar su cotizador en XAOL para: *${serviceName}*. Extras: ${selectedExtras.length ? selectedExtras.join(', ') : 'Ninguno'}. Presupuesto estimado: $${total.toLocaleString('es-MX')} MXN. ¿Podemos agendar una llamada de 10 min para revisar mi negocio?`;
+      const msg = `Hola XAOL, acabo de revisar su cotizador para: *${serviceName}*. Extras: ${selectedExtras.length ? selectedExtras.join(', ') : 'Ninguno'}. Presupuesto estimado: $${total.toLocaleString('es-MX')} MXN. ¿Podemos revisar el alcance para mi negocio?`;
       const btn = document.getElementById('btnQuoteWhatsapp');
       btn.href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
     }
@@ -811,7 +921,7 @@
       document.getElementById('hoursSaved').innerText = `${hoursSaved.toFixed(1)} hrs`;
       document.getElementById('moneySaved').innerText = `$${moneySaved.toLocaleString('es-MX')} MXN`;
 
-      const msg = `Hola Xaol, vi que puedo ahorrar ${hoursSaved.toFixed(1)} horas al mes. Me interesa automatizar mi negocio.`;
+      const msg = `Hola XAOL, vi que puedo ahorrar ${hoursSaved.toFixed(1)} horas al mes. Me interesa automatizar mi negocio.`;
       document.getElementById('roiWhatsappBtn').href = `https://wa.me/${PHONE}?text=${encodeURIComponent(msg)}`;
     }
 
@@ -848,27 +958,27 @@
   </script>
 
   <!-- Live Demo Modal -->
-  <div id="demoModal" class="fixed inset-0 z-[100] hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="w-full max-w-5xl h-[85vh] bg-zinc-950 border border-zinc-800 rounded-lg overflow-hidden flex flex-col shadow-2xl">
-      <div class="bg-zinc-900 border-b border-zinc-800 px-4 py-2.5 flex justify-between items-center text-xs font-mono">
+  <div id="demoModal" role="dialog" aria-modal="true" aria-labelledby="demoModalTitle" onclick="if(event.target===this) closeDemoModal()" class="fixed inset-0 z-[100] hidden bg-black/80 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="w-full max-w-5xl h-[85vh] bg-[#0D0C0B] border border-[#2A2825] rounded-lg overflow-hidden flex flex-col shadow-2xl">
+      <div class="bg-[#161513] border-b border-[#2A2825] px-4 py-2.5 flex justify-between items-center text-xs font-mono">
         <div class="flex items-center gap-3">
           <div class="flex space-x-1.5">
             <div class="w-2.5 h-2.5 rounded-full bg-zinc-700 cursor-pointer hover:bg-rose-500" onclick="closeDemoModal()"></div>
             <div class="w-2.5 h-2.5 rounded-full bg-zinc-700"></div>
             <div class="w-2.5 h-2.5 rounded-full bg-zinc-700"></div>
           </div>
-          <span class="text-zinc-300 font-semibold">XAOL Live Interactive Demo</span>
+          <span id="demoModalTitle" class="text-[#C6A463] font-semibold">XAOL Live Interactive Demo</span>
         </div>
-        <button onclick="closeDemoModal()" class="text-zinc-400 hover:text-white transition font-mono text-base leading-none">&times;</button>
+        <button onclick="closeDemoModal()" aria-label="Cerrar visor de demo" class="text-zinc-400 hover:text-[#F5F3EF] transition font-mono text-base leading-none">&times;</button>
       </div>
-      <div class="flex-1 bg-zinc-950 relative">
+      <div class="flex-1 bg-[#0D0C0B] relative">
         <iframe id="demoIframe" src="about:blank" class="absolute inset-0 w-full h-full border-0"></iframe>
       </div>
     </div>
   </div>
 
-  <!-- Polished, Stationary WhatsApp Button (Sin animate-bounce molesto) -->
-  <a href="https://wa.me/525931269253?text=Hola%20Ian!%20Me%20interesa%20digitalizar%20mi%20negocio." target="_blank" class="fixed bottom-6 right-6 z-50 p-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-zinc-950 shadow-lg shadow-emerald-950/40 transition hover:scale-105 flex items-center justify-center" title="Escríbenos por WhatsApp" aria-label="WhatsApp">
+  <!-- Polished, Stationary WhatsApp Button -->
+  <a href="https://wa.me/525931269253?text=Hola%20XAOL%2C%20me%20interesa%20digitalizar%20mi%20negocio." target="_blank" rel="noopener noreferrer" class="fixed bottom-6 right-6 z-50 p-3.5 rounded-full bg-emerald-500 hover:bg-emerald-400 text-[#0D0C0B] shadow-lg shadow-emerald-950/40 transition hover:scale-105 flex items-center justify-center" title="Escríbenos por WhatsApp" aria-label="WhatsApp">
     <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.664-.698c.97.529 1.771.815 2.796.815 3.18 0 5.767-2.587 5.768-5.766 0-3.18-2.587-5.766-5.768-5.766zm-7.669 5.766c.001-4.246 3.456-7.701 7.7-7.701 4.245 0 7.699 3.455 7.7 7.701 0 4.246-3.454 7.7-7.7 7.7-1.285 0-2.529-.323-3.633-.938l-4.067 1.066 1.086-3.968c-.686-1.144-1.086-2.454-1.086-3.86zm9.324 2.871c-.139-.07-.822-.406-.949-.453-.127-.047-.22-.07-.313.07-.093.14-.36.453-.441.547-.082.094-.163.105-.302.035-.139-.07-.587-.216-1.119-.69-.413-.369-.692-.825-.773-.965-.082-.14-.009-.215.061-.285.063-.062.139-.163.209-.244.07-.082.093-.14.139-.233.047-.094.024-.175-.011-.245-.035-.07-.313-.755-.429-1.034-.113-.271-.228-.234-.313-.238-.081-.004-.174-.005-.267-.005-.093 0-.244.035-.372.175-.128.14-.488.477-.488 1.163 0 .686.5 1.349.57 1.442.07.094.984 1.502 2.384 2.107.333.144.593.23.796.295.334.106.638.091.879.055.268-.04.822-.336.938-.661.116-.326.116-.605.081-.661-.035-.056-.128-.094-.267-.163z"/></svg>
   </a>
 
