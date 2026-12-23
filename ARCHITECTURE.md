@@ -27,7 +27,7 @@ flowchart TD
         TechSpec["System Architecture Blueprint (Stack Specification)"]
         Bento["Bento Interactive Demos (SAT Parser, Dashboard, Customs Flow)"]
         ROICalc["Interactive ROI & Operational Savings Calculator"]
-        Team["Engineering Founders (UNAM Informatics)"]
+        Team["Founder & Engineering Network (UNAM Informatics)"]
         CTA["Final CTA & Lead Intake (Direct WhatsApp & Email)"]
         Footer["Colophon & System Status Footer"]
     end

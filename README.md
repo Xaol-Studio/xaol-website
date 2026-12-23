@@ -9,20 +9,19 @@
   <a href="https://xaol-website.vercel.app"><img src="https://img.shields.io/badge/Production_URL-xaol--website.vercel.app-059669?style=flat-square&logo=vercel&logoColor=white" alt="Production URL" /></a>
   <a href="https://github.com/Xaol-Studio"><img src="https://img.shields.io/badge/Organization-@Xaol--Studio-1e293b?style=flat-square&logo=github&logoColor=white" alt="Organization" /></a>
   <img src="https://img.shields.io/badge/Architecture-Zero--Build%20%2F%20Edge%20Native-blue?style=flat-square" alt="Architecture" />
-  <img src="https://img.shields.io/badge/Performance-100%2F100%20Lighthouse-emerald?style=flat-square" alt="Performance" />
 </p>
 
 ---
 
-## 📌 Overview
+## Overview
 
 This repository hosts the primary production web platform and interactive client demonstrators for **XAOL Software Studio**.
 
-Unlike standard agency websites that rely on heavy content management systems, slow third-party plugins, and tracking bloat, the XAOL platform is engineered with **zero-build client performance**. It loads instantly on mobile networks, demonstrates live software capabilities in real time, and allows prospective clients to test working software modules before signing a contract.
+Unlike standard agency websites that rely on heavy content management systems, slow third-party plugins, and tracking bloat, the XAOL platform is engineered with **zero-build client performance**. It loads fast on mobile networks, demonstrates live software capabilities in real time, and allows prospective clients to test working software modules before signing a contract.
 
 ---
 
-## 🏛️ Architectural Highlights
+## Architectural Highlights
 
 - **Zero Runtime Cold-Starts:** 100% client-side execution for all demonstrators. No backend container spin-up delays or API gateway timeouts.
 - **Edge Deployment Ready:** Configured for high-speed edge delivery via Vercel (`vercel.json`) with clean asset routing and immutable caching headers.
@@ -31,7 +30,7 @@ Unlike standard agency websites that rely on heavy content management systems, s
 
 ---
 
-## 🧪 Interactive Client Demonstrators (`/demo`)
+## Interactive Client Demonstrators (`/demo`)
 
 Each demonstrator is an autonomous, standalone single-page application addressing a high-frequency business operational problem:
 
@@ -45,7 +44,7 @@ Each demonstrator is an autonomous, standalone single-page application addressin
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 xaol-website/
@@ -63,7 +62,7 @@ xaol-website/
 
 ---
 
-## 🚀 Deployment & Local Development
+## Deployment & Local Development
 
 ### Option A: 1-Click Vercel Deployment (Recommended)
 This repository is optimized for continuous deployment with Vercel:
@@ -105,9 +104,9 @@ server {
 
 ---
 
-## 📞 Studio Contact & Commercial Inquiries
+## Studio Contact & Commercial Inquiries
 
-- **Lead Engineer:** Ian Miguel Delgado Huitrón ([@iamhuitron](https://github.com/iamhuitron))
+- **Founder & Lead Engineer:** Ian Miguel Delgado Huitrón ([@iamhuitron](https://github.com/iamhuitron))
 - **Organization:** [github.com/Xaol-Studio](https://github.com/Xaol-Studio)
 - **Direct WhatsApp:** [+52 593 126 9253](https://wa.me/525931269253)
 - **Official Email:** [xaolstudio@gmail.com](mailto:xaolstudio@gmail.com)
