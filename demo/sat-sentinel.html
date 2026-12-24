@@ -252,14 +252,16 @@
       document.getElementById('audit-timestamp').innerText = `Auditado a las ${now}`;
 
       // 1. Extract RFC Emisor
-      const rfcMatch = xml.match(/<cfdi:Emisor[^>]*Rfc="([^"]+)"/i);
+      const rfcMatch = xml.match(/<cfdi:Emisor\b[^>]*\bRfc="([^"]+)"/i);
       const rfc = rfcMatch ? rfcMatch[1].toUpperCase() : 'DESCONOCIDO';
 
-      // 2. Extract SubTotal & Total & Impuestos
-      const subtotalMatch = xml.match(/SubTotal="([^"]+)"/i);
-      const totalMatch = xml.match(/Total="([^"]+)"/i);
-      const ivaMatch = xml.match(/TotalImpuestosTrasladados="([^"]+)"/i);
-      const versionMatch = xml.match(/Version="([^"]+)"/i);
+      // 2. Extract Comprobante header attributes (avoid matching <?xml version="1.0"?> or SubTotal as Total)
+      const comprobanteMatch = xml.match(/<cfdi:Comprobante\b[^>]*>/i);
+      const header = comprobanteMatch ? comprobanteMatch[0] : xml;
+      const subtotalMatch = header.match(/\bSubTotal="([^"]+)"/i);
+      const totalMatch = header.match(/\bTotal="([^"]+)"/i);
+      const versionMatch = header.match(/\bVersion="([^"]+)"/i);
+      const ivaMatch = xml.match(/\bTotalImpuestosTrasladados="([^"]+)"/i);
 
       const subtotal = subtotalMatch ? parseFloat(subtotalMatch[1]) : 0;
       const total = totalMatch ? parseFloat(totalMatch[1]) : 0;
